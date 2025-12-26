@@ -1,0 +1,20 @@
+{
+  "name": "mysql-access",
+  "version": "1.0.0",
+  "description": "A lightweight, web-based database client for backend developers.",
+  "author": "Anthony Gunardi",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "start": "npm run dev",
+    "test": "npm run test:server && npm run test:client",
+    "test:client": "cd client && npm test",
+    "test:server": "cd server && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

@@ -1,0 +1,49 @@
+# Task List
+
+- [x] Phase 1: Project Planning & Architecture
+    - [x] Create Project Scoping and Prioritization (MVP)
+    - [x] Define Technology Stack and Architecture
+    - [x] Create Initial Development Plan
+- [x] Phase 1: Foundation
+    - [x] Project Scaffolding (Node.js, Express, React)
+    - [x] Sequelize Initialization & Migration Setup
+- [x] Phase 2: Authentication
+    - [x] Login API & JWT Implementation
+    - [x] Encryption Helper Functions
+- [x] Phase 3: Connection Manager
+    - [x] Connection CRUD API
+    - [x] Sidebar UI
+- [x] Phase 4: The Core (Editor)
+    - [x] Monaco Editor Integration
+    - [x] Raw SQL API Endpoint
+- [x] Phase 5: Data Grid
+    - [x] Table Rendering
+    - [x] Pagination
+    - [x] Inline Editing Logic
+- [x] Phase 6: Schema Management
+    - [x] Sidebar Table List
+    - [x] Table Structure View
+    - [x] Context Menu (Refresh, Truncate, Drop)
+- [x] Phase 7: UI Polish & Mobile Responsiveness
+    - [x] Modern Login Page
+    - [x] Make Editor & Table Responsive
+- [x] Phase 8: User Management
+    - [x] Create Admin User Seeder
+- [x] Phase 9: Unit Testing
+    - [x] Setup Jest (server) & Vitest (client) with coverage
+    - [x] Server Tests (76 tests)
+        - [x] authController tests (login, register, logout, validation)
+        - [x] connectionController tests (CRUD, encryption, errors)
+        - [x] queryController tests (execute, update, tables, structure, truncate, drop)
+        - [x] logger tests (file rotation, log levels)
+        - [x] config tests (env variables, defaults)
+    - [x] Client Tests (75 tests)
+        - [x] Component tests (Sidebar, ConnectionModal, ResultsTable, QueryEditor, etc.)
+        - [x] Context tests (AuthContext)
+        - [x] Hook tests (useQueryRunner)
+        - [x] Page tests (Dashboard, Login)
+        - [x] Service tests (api, queryService)
+    - [x] Achieve strict per-file coverage targets (90%+ statements, 80%+ branches)
+    - [x] Reorganize client tests to centralized `src/tests/` folder
+- [x] Phase 10: Documentation
+    - [x] Create README.md
